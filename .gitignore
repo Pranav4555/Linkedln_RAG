@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (exclude from git)
+data/clients/*/
+*.faiss
+*.pkl
+*.npy
+*.jsonl
+
+# Keep example structure but not actual data
+!data/clients/client_001/persona_adam_grant/.gitkeep
+!data/clients/client_002/persona_sahil_bloom/.gitkeep
+
+# Evaluation outputs
+evals/outputs/
+evals/metrics/*.png
+evals/metrics/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
